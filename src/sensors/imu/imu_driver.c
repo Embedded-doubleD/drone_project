@@ -32,7 +32,7 @@
 #define MPU6050_WHO_AM_I_VALUE     0x68
 
 /* MPU6050 sensitivities */
-#define MPU6050_ACCEL_SENSITIVITY  16384.0f
+#define MPU6050_ACCEL_SENSITIVITY  4096.0f
 #define MPU6050_GYRO_SENSITIVITY   131.0f
 
 #define GRAVITY                    9.80665f
@@ -148,8 +148,8 @@ int imu_init(void)
         return ret;
     }
 
-    /* Accelerometer range: +/- 2g */
-    ret = imu_write_register(MPU6050_REG_ACCEL_CONFIG, 0x00);
+    /* Accelerometer range: +/- 8g */
+    ret = imu_write_register(MPU6050_REG_ACCEL_CONFIG, 0x10);
 
     if (ret < 0) {
         return ret;

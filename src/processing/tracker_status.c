@@ -6,6 +6,7 @@
 
 #include "tracker_status.h"
 #include "telemetry_data.h"
+#include "fsm.h"
 
 /* Physical constants */
 #define GRAVITY_M_S2                9.80665f
@@ -112,7 +113,8 @@ void tracker_status_imu_error(void)
 
 void tracker_status_update(float ax, float ay, float az,
                            float gx, float gy, float gz,
-                           uint16_t flags)
+                           uint16_t flags,
+                           fsm_mode_t mode)
 {
     k_mutex_lock(&tracker_status_mutex, K_FOREVER);
 
@@ -133,7 +135,8 @@ void tracker_status_update(float ax, float ay, float az,
     invalid_start_ms = 0;
 
     /* An impact flag has immediate priority. */
-    if ((flags & FLAG_IMPACT) != 0U) {
+    if ((mode == FSM_MODE_ADVANCED) &&
+        ((flags & FLAG_IMPACT) != 0U)) {
         problem_latched = true;
     }
 
@@ -164,8 +167,10 @@ void tracker_status_update(float ax, float ay, float az,
      */
     if (problem_latched) {
         bool healthy =
-            ((flags & (FLAG_IMU_INVALID | FLAG_IMPACT)) == 0U) &&
-            !critical_condition;
+            ((flags & FLAG_IMU_INVALID) == 0U) &&
+            !critical_condition &&
+            !((mode == FSM_MODE_ADVANCED) &&
+            ((flags & FLAG_IMPACT) != 0U));
 
         if (healthy) {
             if (problem_recovery_start_ms == 0) {
