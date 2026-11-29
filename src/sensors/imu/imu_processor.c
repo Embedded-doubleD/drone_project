@@ -134,7 +134,8 @@ imu_event_mask_t imu_processor_process(
         corrected_imu->gyro_x,
         corrected_imu->gyro_y,
         corrected_imu->gyro_z,
-        status_telemetry.flags
+        status_telemetry.flags,
+        fsm_get_mode()
     );
 
     if (events & IMU_EVENT_IMPACT)
