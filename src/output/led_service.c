@@ -48,7 +48,7 @@ int led_set_color(led_color_t color) {
     int green = 0;
     int blue = 0;
 
-    /* Yellow is produced by turning on red and green simultaneously. */
+
     switch (color) {
         case LED_COLOR_OFF:
             red = 0;
@@ -78,6 +78,11 @@ int led_set_color(led_color_t color) {
         case LED_COLOR_MAGENTA:
             red = 1;
             green = 0;
+            blue = 1;
+            break;
+        case LED_COLOR_WHITE:
+            red = 1;
+            green = 1;
             blue = 1;
             break;
         default:

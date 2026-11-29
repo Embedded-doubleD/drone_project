@@ -7,6 +7,7 @@ typedef enum {
     FSM_MODE_TEST = 0,
     FSM_MODE_NORMAL,
     FSM_MODE_SIMU,
+    FSM_MODE_ADVANCED,
 } fsm_mode_t;
 
 int fsm_init(void);

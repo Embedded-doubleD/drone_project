@@ -12,6 +12,8 @@
 #include "app/config.h"
 // Temporal
 #include "gps_service.h"
+// ADVANCED MODE
+#include "processing/advanced_stats.h"
 
 #define OUT_STACK_SIZE    2048    /* PROVISIONAL: medir el uso real (buffers de 222 y 640 bytes) */
 #define OUT_PRIORITY      4       /* PROVISIONAL: más prioritario que los sensores */
@@ -43,6 +45,7 @@ void output_service_set_mode(fsm_mode_t mode) {
     switch (mode) {
         case FSM_MODE_SIMU: period = SIMU_PERIOD_MS; break;
         case FSM_MODE_NORMAL: period = NORMAL_PERIOD_MS; break;
+        case FSM_MODE_ADVANCED: period = ADVANCED_PERIOD_MS; break;
         case FSM_MODE_TEST:
         default: period = TEST_PERIOD_MS; break;
     }
@@ -53,7 +56,7 @@ void output_service_set_mode(fsm_mode_t mode) {
     k_timer_stop(&statistics_timer);
     k_sem_reset(&statistics_tick_sem);
 
-    if (mode == FSM_MODE_NORMAL) {
+    if (mode == FSM_MODE_NORMAL || mode == FSM_MODE_ADVANCED) {
         statistics_reset();
         k_timer_start(&statistics_timer,
                       K_MSEC(STATISTICS_PERIOD_MS),
@@ -131,6 +134,47 @@ static void print_statistics(void)
     printk("\n");
 }
 
+static const char *mode_name(fsm_mode_t mode)
+{
+    switch (mode) {
+    case FSM_MODE_TEST:     return "TEST";
+    case FSM_MODE_ADVANCED: return "ADVANCED";
+    case FSM_MODE_NORMAL:
+    default:                return "NORMAL";
+    }
+}
+
+static const char *adv_event_name(advanced_event_t event)
+{
+    switch (event) {
+    case ADV_EVENT_FREE_FALL: return "FREE_FALL";
+    case ADV_EVENT_MOTION:    return "MOTION";
+    case ADV_EVENT_IMPACT:    return "IMPACT";
+    case ADV_EVENT_NONE:
+    default:                  return "NONE";
+    }
+}
+
+static void print_advanced(void)
+{
+    advanced_stats_t adv;
+
+    advanced_stats_get(&adv);   // Devuelve una copia protegida por mutex
+
+    printk("ADVANCED: free_fall=%u motion=%u impact=%u\n",
+           (unsigned)adv.free_fall_count,
+           (unsigned)adv.motion_count,
+           (unsigned)adv.impact_count);
+
+    if (adv.latest_event == ADV_EVENT_NONE) {
+        printk("LAST EVENT: none\n\n");
+    } else {
+        printk("LAST EVENT: %s at t=%u ms\n\n",
+               adv_event_name(adv.latest_event),
+               (unsigned)adv.latest_timestamp_ms);
+    }
+}
+
 static void out_thread(void *p1, void *p2, void *p3) {
     static char frame[SIMU_FRAME_BUF];
     static char report[REPORT_BUF];
@@ -149,7 +193,7 @@ static void out_thread(void *p1, void *p2, void *p3) {
         fsm_mode_t mode = fsm_get_mode();
         telemetry_get(&t);
 
-        if (mode == FSM_MODE_NORMAL &&
+        if ((mode == FSM_MODE_NORMAL || mode == FSM_MODE_ADVANCED) &&
             k_sem_take(&statistics_tick_sem, K_NO_WAIT) == 0) {
             print_statistics();
         }
@@ -161,7 +205,7 @@ static void out_thread(void *p1, void *p2, void *p3) {
             }
             seq++;    /* uint16_t: tras 65535 vuelve a 00000 */
         } else {
-            const char *name = (mode == FSM_MODE_TEST) ? "TEST" : "NORMAL";
+            const char *name = mode_name(mode);
             int n = report_format(report, sizeof report, name, &t);
             if (n > 0) {
                 gps_stats_t gs;
@@ -169,6 +213,7 @@ static void out_thread(void *p1, void *p2, void *p3) {
                 printk("GPS stats: ok=%u bad=%u dropped=%u\n",
                     (unsigned)gs.gga_ok, (unsigned)gs.lines_bad, (unsigned)gs.lines_dropped);
                 printk("%s", report);
+                if (mode == FSM_MODE_ADVANCED) print_advanced();
             }
         }
     }
