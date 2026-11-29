@@ -159,7 +159,7 @@ int ldr_service_read(void)
         printk("LDR raw=%u\n", (unsigned)event.adc_raw);
     }*/
 
-    if (fsm_get_mode() == FSM_MODE_NORMAL) {
+    if (fsm_get_mode() == FSM_MODE_NORMAL || fsm_get_mode() == FSM_MODE_ADVANCED) {
         statistics_add_light(
             (float)ldr_raw_to_dpct(event.adc_raw) / 10.0f
         );

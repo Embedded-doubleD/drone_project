@@ -5,6 +5,7 @@
 #define SIMU_PERIOD_MS        100     /* 10 Hz */
 #define TEST_PERIOD_MS        2000
 #define NORMAL_PERIOD_MS      5000
+#define ADVANCED_PERIOD_MS    5000
 #define STATS_WINDOW_S        30
 #define SIMU_BAUDRATE         115200
 

@@ -7,6 +7,7 @@
 #include "output_service.h"
 #include "telemetry_data.h"
 #include "config.h"
+#include "processing/advanced_stats.h"
 
 #define DEBOUNCE_MS      0
 
@@ -48,6 +49,10 @@ static led_color_t color_for(fsm_mode_t m)
         return LED_COLOR_MAGENTA;
     }
 
+    if (m == FSM_MODE_ADVANCED) {
+        return LED_COLOR_WHITE;
+    }
+
     telemetry_get(&t);
     return color_for_state(t.state);
 }
@@ -62,6 +67,9 @@ static fsm_mode_t next_mode(fsm_mode_t m)
         return FSM_MODE_SIMU;
 
     case FSM_MODE_SIMU:
+        return FSM_MODE_ADVANCED;
+    
+    case FSM_MODE_ADVANCED:
     default:
         return FSM_MODE_TEST;
     }
@@ -69,6 +77,9 @@ static fsm_mode_t next_mode(fsm_mode_t m)
 
 static void enter_mode(fsm_mode_t m)
 {
+    if (m == FSM_MODE_ADVANCED)
+        advanced_stats_reset();
+        
     atomic_set(&mode, m);
 
     output_service_set_mode(m);

@@ -24,7 +24,7 @@ void imu_processor_process(const imu_data_t *imu,
     attitude_t attitude;
     float dt_s;
 
-    if (fsm_get_mode() == FSM_MODE_NORMAL) {
+    if (fsm_get_mode() == FSM_MODE_NORMAL || fsm_get_mode() == FSM_MODE_ADVANCED) {
         statistics_add_imu(
             imu->accel_x,
             imu->accel_y,

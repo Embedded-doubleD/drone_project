@@ -152,7 +152,7 @@ int temp_hum_read(int32_t *temp_dc, int32_t *hum_dpct)
 
     telemetry_set_env(*temp_dc, *hum_dpct);
     
-    if (fsm_get_mode() == FSM_MODE_NORMAL) {
+    if (fsm_get_mode() == FSM_MODE_NORMAL || fsm_get_mode() == FSM_MODE_ADVANCED) {
         statistics_add_environment(
             (float)*temp_dc / 10.0f,
             (float)*hum_dpct / 10.0f
