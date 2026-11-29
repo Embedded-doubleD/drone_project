@@ -1,5 +1,6 @@
 #include <zephyr/kernel.h>
 #include <zephyr/sys/util.h>
+#include <zephyr/sys/printk.h>
 
 #include "imu_calibration.h"
 #include "imu_driver.h"
@@ -7,6 +8,7 @@
 #include "imu_processor.h"
 #include "imu_recovery.h"
 #include "imu_service.h"
+#include "imu_event_detector.h"
 #include "telemetry_data.h"
 #include "processing/motion.h"
 #include "processing/tracker_status.h"
@@ -18,6 +20,7 @@
  * IMU acquisition thread.
  * Sleeps until the MPU6050 signals Data Ready.
  */
+
 static void imu_thread(void *p1, void *p2, void *p3)
 {
     ARG_UNUSED(p1);
@@ -107,11 +110,12 @@ static void imu_thread(void *p1, void *p2, void *p3)
                 &corrected_imu
             );
 
-            imu_processor_process(
-                &imu,
-                &corrected_imu,
-                k_uptime_get()
-            );
+        imu_processor_process(
+            &imu,
+            &corrected_imu,
+            k_uptime_get()
+        );
+
         } else {
             tracker_status_imu_error();
         }

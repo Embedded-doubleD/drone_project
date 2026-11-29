@@ -1,4 +1,5 @@
 #include "imu_processor.h"
+#include "imu_event_detector.h"
 
 #include "telemetry_data.h"
 #include "app/fsm.h"
@@ -6,6 +7,7 @@
 #include "processing/motion.h"
 #include "processing/statistics.h"
 #include "processing/tracker_status.h"
+#include "processing/advanced_stats.h"
 
 static int64_t last_sample_ms;
 
@@ -14,15 +16,41 @@ void imu_processor_init(void)
     last_sample_ms = 0;
     attitude_reset();
     motion_reset();
+    event_detector_init();
 }
 
-void imu_processor_process(const imu_data_t *imu,
-                           const imu_data_t *corrected_imu,
-                           int64_t now_ms)
+imu_event_mask_t imu_processor_process(
+    const imu_data_t *imu,
+    const imu_data_t *corrected_imu,
+    int64_t now_ms)
 {
     telemetry_t status_telemetry;
     attitude_t attitude;
     float dt_s;
+
+    imu_event_mask_t events;
+
+    events = event_detector_process(
+        imu,
+        corrected_imu,
+        now_ms
+    );
+
+    /* Register detected events in ADVANCED mode. */
+    if (fsm_get_mode() == FSM_MODE_ADVANCED) {
+
+        if (events & IMU_EVENT_FREE_FALL) {
+            advanced_stats_record_event(ADV_EVENT_FREE_FALL);
+        }
+
+        if (events & IMU_EVENT_MOTION) {
+            advanced_stats_record_event(ADV_EVENT_MOTION);
+        }
+
+        if (events & IMU_EVENT_IMPACT) {
+            advanced_stats_record_event(ADV_EVENT_IMPACT);
+        }
+    }
 
     if (fsm_get_mode() == FSM_MODE_NORMAL || fsm_get_mode() == FSM_MODE_ADVANCED) {
         statistics_add_imu(
@@ -94,6 +122,9 @@ void imu_processor_process(const imu_data_t *imu,
 
     telemetry_flag_clear(FLAG_IMU_INVALID);
 
+    if (events & IMU_EVENT_IMPACT)
+        telemetry_flag_set(FLAG_IMPACT);
+
     telemetry_get(&status_telemetry);
 
     tracker_status_update(
@@ -105,4 +136,9 @@ void imu_processor_process(const imu_data_t *imu,
         corrected_imu->gyro_z,
         status_telemetry.flags
     );
+
+    if (events & IMU_EVENT_IMPACT)
+        telemetry_flag_clear(FLAG_IMPACT);
+
+    return events;
 }

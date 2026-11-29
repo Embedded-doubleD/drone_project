@@ -24,12 +24,14 @@ target_sources(app PRIVATE
     src/sensors/imu/imu_calibration.c
     src/sensors/imu/imu_processor.c
     src/sensors/imu/imu_recovery.c
+    src/sensors/imu/imu_event_detector.c
     src/sensors/temp_hum_service.c
     src/processing/attitude.c
     src/processing/statistics.c
     src/processing/tracker_status.c
     src/processing/motion.c
     src/processing/advanced_stats.c
+
 )
 
 target_include_directories(app PRIVATE
