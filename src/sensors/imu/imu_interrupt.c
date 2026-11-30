@@ -18,10 +18,7 @@ static const struct device *imu_gpio_port =
 /* One pending event is enough: we only need the latest sample. */
 K_SEM_DEFINE(imu_data_ready_sem, 0, 1);
 
-/*
- * GPIO interrupt handler.
- * Keep the ISR short: do not perform I2C operations here.
- */
+
 static void imu_gpio_isr(const struct device *dev,
                          struct gpio_callback *cb,
                          uint32_t pins)
