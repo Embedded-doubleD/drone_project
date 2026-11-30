@@ -1,5 +1,6 @@
 # Embedded Drone Telemetry & Black-Box Monitoring System
 
+**Authors:** David Márquez & David Suárez
 **Course:** Embedded Platforms and Communications for IoT (EPC4IoT)  
 **Project:** Embedded Subsystem for Drone Tracking and Telemetry  
 **Target board:** STM32WL55JC Nucleo (`nucleo_wl55jc`)  
