@@ -1,0 +1,8 @@
+simu_60s.txt: 613 tramas de ~613 esperadas por TMS; 0 saltos > 150 ms, el mayor de 101 ms
+  tramo analizado: t=0.0 a 61.2 s (613 tramas)
+  orientacion mediana: roll=-1.1 pitch=-4.0 yaw=-63.7 deg
+  Z de -100.47 a -100.45 m; VZ de +0.00 a +0.01 m/s
+  modulo |a| (m/s2): p50=8.913 p95=8.952 p99=8.972 max=8.975
+  aceleracion lineal con g=9.80665: p50=0.894 p95=0.934 p99=0.954 max=0.992
+  aceleracion lineal con g=8.913: p50=0.028 p95=0.060 p99=0.073 max=0.107
+  giroscopio (deg/s): p50=0.100 p95=0.141 p99=0.173 max=0.224
