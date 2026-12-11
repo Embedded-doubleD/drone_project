@@ -1,0 +1,106 @@
+[   2.48] 
+[   2.48] STATISTICS (30 s):
+[   2.48] IMU STACK: unused=472 bytes
+[   2.49] LIGHT: mean=53.6 % min=53.4 % max=53.9 %
+[   2.49] TEMP: mean=24.3 C min=24.3 C max=24.4 C
+[   2.49] HUM: mean=46.3 % min=46.1 % max=46.4 %
+[   2.50] ACC: mean=8.96 m/s2 min=8.75 m/s2 max=9.12 m/s2
+[   2.50] GYRO: mean=0.28 deg/s min=0.13 deg/s max=0.46 deg/s
+[   2.50] 
+[   2.51] GPS stats: ok=2210 bad=2 dropped=0
+[   2.51] MODE:NORMAL
+[   2.52] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[   2.52] IMU: ax=+000.78m/s2 ay=+000.05m/s2 az=+008.93m/s2
+[   2.52] IMU: gx=+0000.1deg/s gy=+0000.2deg/s gz=+0000.1deg/s
+[   2.53] ATT: roll=+000.43deg pitch=-005.20deg yaw=+000.52deg
+[   2.53] LIGHT: 053.5%
+[   2.53] ENV: temp=+024.3C hum=046.1%
+[   2.53] STATUS: IDLE
+[   2.54] FLAGS: 0x00C2
+[   2.54] 
+[   8.46] GPS stats: ok=2215 bad=2 dropped=0
+[   8.46] MODE:NORMAL
+[   8.47] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[   8.47] IMU: ax=+000.81m/s2 ay=+000.05m/s2 az=+008.97m/s2
+[   8.48] IMU: gx=+0000.1deg/s gy=+0000.1deg/s gz=+0000.1deg/s
+[   8.48] ATT: roll=+000.41deg pitch=-005.20deg yaw=+001.01deg
+[   8.48] LIGHT: 053.9%
+[   8.49] ENV: temp=+024.4C hum=046.1%
+[   8.49] STATUS: IDLE
+[   8.49] FLAGS: 0x00C2
+[   8.49] 
+[  13.44] GPS stats: ok=2220 bad=2 dropped=0
+[  13.44] MODE:NORMAL
+[  13.45] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  13.46] IMU: ax=+000.82m/s2 ay=+000.06m/s2 az=+008.96m/s2
+[  13.46] IMU: gx=+0000.1deg/s gy=+0000.2deg/s gz=+0000.0deg/s
+[  13.46] ATT: roll=+000.46deg pitch=-005.21deg yaw=+001.51deg
+[  13.47] LIGHT: 053.0%
+[  13.47] ENV: temp=+024.4C hum=046.1%
+[  13.47] STATUS: IDLE
+[  13.47] FLAGS: 0x00C2
+[  13.47] 
+[  18.42] GPS stats: ok=2225 bad=2 dropped=0
+[  18.43] MODE:NORMAL
+[  18.43] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  18.44] IMU: ax=+000.82m/s2 ay=+000.05m/s2 az=+008.91m/s2
+[  18.44] IMU: gx=+0000.1deg/s gy=+0000.1deg/s gz=+0000.0deg/s
+[  18.45] ATT: roll=+000.41deg pitch=-005.18deg yaw=+002.01deg
+[  18.45] LIGHT: 053.3%
+[  18.45] ENV: temp=+024.4C hum=046.1%
+[  18.45] STATUS: IDLE
+[  18.45] FLAGS: 0x00C2
+[  18.45] 
+[  23.41] GPS stats: ok=2230 bad=2 dropped=0
+[  23.41] MODE:NORMAL
+[  23.42] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  23.42] IMU: ax=+001.23m/s2 ay=+001.37m/s2 az=+008.33m/s2
+[  23.42] IMU: gx=-0008.6deg/s gy=+0005.9deg/s gz=+0067.4deg/s
+[  23.43] ATT: roll=+008.58deg pitch=-004.10deg yaw=+078.63deg
+[  23.43] LIGHT: 067.5%
+[  23.43] ENV: temp=+024.4C hum=046.0%
+[  23.44] STATUS: FLYING
+[  23.44] FLAGS: 0x00C2
+[  23.44] 
+[  28.39] GPS stats: ok=2236 bad=2 dropped=0
+[  28.39] MODE:NORMAL
+[  28.40] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  28.40] IMU: ax=+000.53m/s2 ay=+000.60m/s2 az=+008.94m/s2
+[  28.41] IMU: gx=+0000.1deg/s gy=+0000.3deg/s gz=+0000.1deg/s
+[  28.41] ATT: roll=+003.66deg pitch=-003.61deg yaw=+100.47deg
+[  28.41] LIGHT: 055.6%
+[  28.42] ENV: temp=+024.4C hum=046.1%
+[  28.42] STATUS: FLYING
+[  28.42] FLAGS: 0x00C2
+[  28.42] 
+[  32.37] 
+[  32.37] STATISTICS (30 s):
+[  32.38] IMU STACK: unused=472 bytes
+[  32.38] LIGHT: mean=54.5 % min=49.6 % max=67.5 %
+[  32.38] TEMP: mean=24.4 C min=24.3 C max=24.4 C
+[  32.39] HUM: mean=46.1 % min=46.0 % max=46.2 %
+[  32.39] ACC: mean=8.98 m/s2 min=1.24 m/s2 max=77.99 m/s2
+[  32.40] GYRO: mean=7.07 deg/s min=0.15 deg/s max=280.91 deg/s
+[  32.40] 
+[  32.40] GPS stats: ok=2241 bad=2 dropped=0
+[  32.40] MODE:NORMAL
+[  32.41] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  32.41] IMU: ax=+000.27m/s2 ay=-000.96m/s2 az=+008.88m/s2
+[  32.42] IMU: gx=+0000.0deg/s gy=+0000.0deg/s gz=+0000.2deg/s
+[  32.42] ATT: roll=-006.31deg pitch=-001.69deg yaw=+112.59deg
+[  32.42] LIGHT: 049.6%
+[  32.43] ENV: temp=+024.4C hum=046.2%
+[  32.43] STATUS: IDLE
+[  32.43] FLAGS: 0x00C2
+[  32.43] 
+[  38.35] GPS stats: ok=2246 bad=2 dropped=0
+[  38.35] MODE:NORMAL
+[  38.36] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  38.37] IMU: ax=+000.27m/s2 ay=-000.96m/s2 az=+008.86m/s2
+[  38.37] IMU: gx=+0000.0deg/s gy=+0000.0deg/s gz=+0000.1deg/s
+[  38.38] ATT: roll=-006.22deg pitch=-001.51deg yaw=+113.03deg
+[  38.38] LIGHT: 050.0%
+[  38.38] ENV: temp=+024.4C hum=046.2%
+[  38.38] STATUS: IDLE
+[  38.38] FLAGS: 0x00C2
+[  38.38] 

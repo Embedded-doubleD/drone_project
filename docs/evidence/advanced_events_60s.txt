@@ -1,0 +1,208 @@
+[   0.00] EE_FALL at t=25395 ms
+[   0.00] 
+[   0.00] GPS stats: ok=84 bad=0 dropped=0
+[   0.00] MODE:ADVANCED
+[   0.00] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[   0.00] IMU: ax=+000.96m/s2 ay=+000.19m/s2 az=+008.95m/s2
+[   0.00] IMU: gx=+0000.0deg/s gy=+0000.0deg/s gz=-0000.1deg/s
+[   0.00] ATT: roll=+001.17deg pitch=-006.21deg yaw=-016.40deg
+[   0.00] LIGHT: 050.8%
+[   0.00] ENV: temp=+023.8C hum=047.6%
+[   0.00] STATUS: FLYING
+[   0.00] FLAGS: 0x00C2
+[   0.00] 
+[   0.00] ADVANCED: free_fall=1 motion=2 impact=0
+[   0.00] LAST EVENT: MOTION at t=76961 ms
+[   0.00] 
+[   0.00] GPS stats: ok=89 bad=0 dropped=0
+[   0.00] MODE:ADVANCED
+[   0.00] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[   0.00] IMU: ax=+000.99m/s2 ay=+000.21m/s2 az=+008.93m/s2
+[   0.00] IMU: gx=+0000.0deg/s gy=+0000.0deg/s gz=-0000.2deg/s
+[   0.51] ATT: roll=+001.35de
+[   3.25] GPS stats: ok=303 bad=0 dropped=0
+[   3.25] MODE:ADVANCED
+[   3.26] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[   3.26] IMU: ax=+000.96m/s2 ay=+000.16m/s2 az=+008.93m/s2
+[   3.27] IMU: gx=+0000.0deg/s gy=+0000.0deg/s gz=-0000.2deg/s
+[   3.27] ATT: roll=+001.34deg pitch=-006.23deg yaw=-058.94deg
+[   3.27] LIGHT: 048.9%
+[   3.28] ENV: temp=+024.0C hum=046.3%
+[   3.28] STATUS: IDLE
+[   3.28] FLAGS: 0x00C2
+[   3.28] 
+[   3.28] ADVANCED: free_fall=1 motion=2 impact=0
+[   3.29] LAST EVENT: MOTION at t=76961 ms
+[   3.29] 
+[   8.23] GPS stats: ok=308 bad=0 dropped=0
+[   8.23] MODE:ADVANCED
+[   8.24] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[   8.24] IMU: ax=+000.95m/s2 ay=+000.21m/s2 az=+008.90m/s2
+[   8.25] IMU: gx=+0000.0deg/s gy=+0000.0deg/s gz=-0000.2deg/s
+[   8.25] ATT: roll=+001.34deg pitch=-006.23deg yaw=-059.92deg
+[   8.26] LIGHT: 049.0%
+[   8.26] ENV: temp=+024.0C hum=046.3%
+[   8.26] STATUS: IDLE
+[   8.26] FLAGS: 0x00C2
+[   8.26] 
+[   8.26] ADVANCED: free_fall=1 motion=2 impact=0
+[   8.27] LAST EVENT: MOTION at t=76961 ms
+[   8.27] 
+[  13.21] GPS stats: ok=313 bad=0 dropped=0
+[  13.21] MODE:ADVANCED
+[  13.22] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  13.23] IMU: ax=+001.74m/s2 ay=+001.02m/s2 az=+009.75m/s2
+[  13.23] IMU: gx=+0002.9deg/s gy=-0028.6deg/s gz=-0017.5deg/s
+[  13.24] ATT: roll=+007.71deg pitch=-006.49deg yaw=+033.70deg
+[  13.24] LIGHT: 073.1%
+[  13.24] ENV: temp=+024.0C hum=046.3%
+[  13.24] STATUS: FLYING
+[  13.24] FLAGS: 0x00C2
+[  13.24] 
+[  13.25] ADVANCED: free_fall=1 motion=3 impact=0
+[  13.25] LAST EVENT: MOTION at t=293097 ms
+[  13.25] 
+[  18.19] GPS stats: ok=318 bad=0 dropped=0
+[  18.19] MODE:ADVANCED
+[  18.20] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  18.21] IMU: ax=+001.39m/s2 ay=-001.11m/s2 az=+008.87m/s2
+[  18.21] IMU: gx=+0000.0deg/s gy=+0001.1deg/s gz=-0000.2deg/s
+[  18.22] ATT: roll=-007.28deg pitch=-008.72deg yaw=+035.23deg
+[  18.22] LIGHT: 066.8%
+[  18.22] ENV: temp=+024.0C hum=046.4%
+[  18.22] STATUS: PROBLEM
+[  18.22] FLAGS: 0x00C2
+[  18.22] 
+[  18.23] ADVANCED: free_fall=2 motion=3 impact=0
+[  18.23] LAST EVENT: FREE_FALL at t=297917 ms
+[  18.23] 
+[  22.18] 
+[  22.18] STATISTICS (30 s):
+[  22.18] IMU STACK: unused=472 bytes
+[  22.18] LIGHT: mean=55.9 % min=47.6 % max=75.0 %
+[  22.19] TEMP: mean=24.0 C min=24.0 C max=24.1 C
+[  22.19] HUM: mean=46.3 % min=46.3 % max=46.5 %
+[  22.20] ACC: mean=8.92 m/s2 min=0.89 m/s2 max=11.91 m/s2
+[  22.20] GYRO: mean=8.11 deg/s min=0.08 deg/s max=177.81 deg/s
+[  22.20] 
+[  22.20] GPS stats: ok=324 bad=0 dropped=0
+[  22.21] MODE:ADVANCED
+[  22.21] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  22.22] IMU: ax=+001.33m/s2 ay=-001.19m/s2 az=+008.82m/s2
+[  22.22] IMU: gx=-0000.6deg/s gy=+0000.4deg/s gz=+0000.0deg/s
+[  22.23] ATT: roll=-007.34deg pitch=-008.49deg yaw=+034.63deg
+[  22.23] LIGHT: 067.3%
+[  22.23] ENV: temp=+024.1C hum=046.5%
+[  22.23] STATUS: IDLE
+[  22.23] FLAGS: 0x00C2
+[  22.23] 
+[  22.24] ADVANCED: free_fall=2 motion=3 impact=0
+[  22.24] LAST EVENT: FREE_FALL at t=297917 ms
+[  22.24] 
+[  28.16] GPS stats: ok=329 bad=0 dropped=0
+[  28.16] MODE:ADVANCED
+[  28.16] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  28.17] IMU: ax=+001.33m/s2 ay=-001.14m/s2 az=+008.86m/s2
+[  28.17] IMU: gx=+0000.1deg/s gy=-0000.2deg/s gz=-0000.1deg/s
+[  28.18] ATT: roll=-007.32deg pitch=-008.51deg yaw=+033.50deg
+[  28.18] LIGHT: 055.4%
+[  28.18] ENV: temp=+024.0C hum=046.5%
+[  28.18] STATUS: IDLE
+[  28.19] FLAGS: 0x00C2
+[  28.19] 
+[  28.19] ADVANCED: free_fall=2 motion=3 impact=0
+[  28.19] LAST EVENT: FREE_FALL at t=297917 ms
+[  28.19] 
+[  33.14] GPS stats: ok=335 bad=0 dropped=0
+[  33.14] MODE:ADVANCED
+[  33.15] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  33.15] IMU: ax=+001.33m/s2 ay=-001.22m/s2 az=+008.82m/s2
+[  33.16] IMU: gx=-0000.5deg/s gy=+0000.1deg/s gz=+0000.2deg/s
+[  33.16] ATT: roll=-007.73deg pitch=-008.36deg yaw=+032.96deg
+[  33.16] LIGHT: 055.7%
+[  33.16] ENV: temp=+024.0C hum=046.6%
+[  33.17] STATUS: IDLE
+[  33.17] FLAGS: 0x00C2
+[  33.17] 
+[  33.17] ADVANCED: free_fall=2 motion=3 impact=0
+[  33.17] LAST EVENT: FREE_FALL at t=297917 ms
+[  33.17] 
+[  38.12] GPS stats: ok=339 bad=0 dropped=0
+[  38.12] MODE:ADVANCED
+[  38.13] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  38.13] IMU: ax=+001.26m/s2 ay=-001.16m/s2 az=+008.86m/s2
+[  38.14] IMU: gx=+0000.1deg/s gy=+0000.3deg/s gz=-0000.3deg/s
+[  38.14] ATT: roll=-007.48deg pitch=-008.35deg yaw=+031.82deg
+[  38.14] LIGHT: 048.6%
+[  38.15] ENV: temp=+024.0C hum=046.7%
+[  38.15] STATUS: IDLE
+[  38.15] FLAGS: 0x00C2
+[  38.15] 
+[  38.15] ADVANCED: free_fall=2 motion=3 impact=0
+[  38.16] LAST EVENT: FREE_FALL at t=297917 ms
+[  38.16] 
+[  43.10] GPS stats: ok=344 bad=0 dropped=0
+[  43.10] MODE:ADVANCED
+[  43.11] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  43.11] IMU: ax=+001.35m/s2 ay=-001.14m/s2 az=+008.85m/s2
+[  43.12] IMU: gx=+0000.2deg/s gy=+0000.0deg/s gz=+0000.0deg/s
+[  43.12] ATT: roll=-007.54deg pitch=-008.50deg yaw=+030.79deg
+[  43.12] LIGHT: 047.9%
+[  43.13] ENV: temp=+024.1C hum=046.7%
+[  43.13] STATUS: IDLE
+[  43.13] FLAGS: 0x00C2
+[  43.13] 
+[  43.13] ADVANCED: free_fall=2 motion=3 impact=0
+[  43.14] LAST EVENT: FREE_FALL at t=297917 ms
+[  43.14] 
+[  48.08] GPS stats: ok=349 bad=0 dropped=0
+[  48.08] MODE:ADVANCED
+[  48.09] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  48.09] IMU: ax=-002.64m/s2 ay=+002.34m/s2 az=+007.93m/s2
+[  48.10] IMU: gx=-0009.2deg/s gy=+0011.0deg/s gz=-0001.0deg/s
+[  48.10] ATT: roll=+019.78deg pitch=+016.50deg yaw=+009.08deg
+[  48.10] LIGHT: 052.4%
+[  48.11] ENV: temp=+024.0C hum=046.8%
+[  48.11] STATUS: FLYING
+[  48.11] FLAGS: 0x00C2
+[  48.11] 
+[  48.11] ADVANCED: free_fall=2 motion=4 impact=0
+[  48.12] LAST EVENT: MOTION at t=329238 ms
+[  48.12] 
+[  52.06] 
+[  52.06] STATISTICS (30 s):
+[  52.07] IMU STACK: unused=472 bytes
+[  52.07] LIGHT: mean=53.0 % min=47.9 % max=66.3 %
+[  52.07] TEMP: mean=24.0 C min=24.0 C max=24.1 C
+[  52.08] HUM: mean=46.7 % min=46.5 % max=46.8 %
+[  52.08] ACC: mean=9.05 m/s2 min=3.07 m/s2 max=79.73 m/s2
+[  52.09] GYRO: mean=7.91 deg/s min=0.07 deg/s max=324.12 deg/s
+[  52.09] 
+[  52.09] GPS stats: ok=352 bad=1 dropped=0
+[  52.09] MODE:ADVANCED
+[  52.10] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  52.10] IMU: ax=+001.03m/s2 ay=+001.52m/s2 az=+008.69m/s2
+[  52.11] IMU: gx=+0005.9deg/s gy=-0002.3deg/s gz=+0004.6deg/s
+[  52.11] ATT: roll=+010.14deg pitch=-006.98deg yaw=+022.68deg
+[  52.11] LIGHT: 053.4%
+[  52.12] ENV: temp=+024.0C hum=046.8%
+[  52.12] STATUS: PROBLEM
+[  52.12] FLAGS: 0x00C2
+[  52.12] 
+[  52.12] ADVANCED: free_fall=2 motion=5 impact=1
+[  52.13] LAST EVENT: IMPACT at t=332717 ms
+[  52.13] 
+[  58.04] GPS stats: ok=357 bad=1 dropped=0
+[  58.04] MODE:ADVANCED
+[  58.05] GPS: fix=0 sats=00 lat=+00.000000 lon=+000.000000 alt=+00000.0m time=--:--:--
+[  58.05] IMU: ax=+001.07m/s2 ay=+001.84m/s2 az=+009.05m/s2
+[  58.06] IMU: gx=-0003.8deg/s gy=-0005.4deg/s gz=+0000.4deg/s
+[  58.06] ATT: roll=+012.34deg pitch=-006.79deg yaw=+018.78deg
+[  58.07] LIGHT: 069.3%
+[  58.07] ENV: temp=+024.1C hum=046.9%
+[  58.07] STATUS: IDLE
+[  58.07] FLAGS: 0x00C2
+[  58.07] 
+[  58.07] ADVANCED: free_fall=2 motion=5 impact=1
+[  58.08] LAST EVENT: IMPACT at t=332717 ms
+[  58.08] 

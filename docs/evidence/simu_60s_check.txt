@@ -1,0 +1,6 @@
+[0] arranque (descartado): longitud 98 (esperada 221 con \r\n); texto que no es una trama SIMU
+[2] arranque (descartado): longitud 433 (esperada 221 con \r\n); checksum 5B != calculado 55; 55 campos (esperados 28)
+Tramas validas: 588  con errores: 0  saltos de secuencia: 0  (errores descartados en el arranque: 2)
+SEQ primera valida: 7326  ultima: 7913
+Periodo segun TMS (reloj de la placa): min 99 ms, max 101 ms, media 100.0 ms sobre 587 intervalos; fuera de 100+-5 ms: 0
+Periodo medio medido en el PC: 99.3 ms (depende del USB y del PC)
